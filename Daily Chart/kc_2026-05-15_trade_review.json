@@ -1,0 +1,10 @@
+{
+  "date": "2026-05-15",
+  "netPnL": 0,
+  "signalsConsidered": 1,
+  "expiredUnfilledOrders": 0,
+  "filledTrades": 0,
+  "rrOnFilledTrades": null,
+  "protectionAmendments": 1,
+  "notes": "Working order placed with attached stop‑loss and target, but it was not filled. No positions opened or closed."
+}

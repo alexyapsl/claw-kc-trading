@@ -1,0 +1,45 @@
+{
+  "base_config": {
+    "symbol": "WALLSTREET",
+    "timeframe_minutes": 3,
+    "order_size": 1.0,
+    "kc_period": 13,
+    "kc_multiplier": 1.3,
+    "entry_offset_points": 3.0,
+    "pending_expiry_bars": 3,
+    "session_timezone": "America/New_York",
+    "session_start": "09:30",
+    "session_end": "16:00",
+    "data_timezone": "America/New_York",
+    "flatten_at_session_end": true,
+    "starting_equity": 0.0
+  },
+  "variants": [
+    {
+      "name": "baseline"
+    },
+    {
+      "name": "wider_channel",
+      "overrides": {
+        "kc_multiplier": 1.5
+      }
+    },
+    {
+      "name": "bigger_entry_offset",
+      "overrides": {
+        "entry_offset_points": 4.0
+      }
+    }
+  ],
+  "parameter_grid": {
+    "kc_multiplier": [
+      1.2,
+      1.3,
+      1.4
+    ],
+    "entry_offset_points": [
+      2.0,
+      3.0
+    ]
+  }
+}
