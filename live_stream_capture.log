@@ -1,0 +1,18 @@
+============================================================
+LIVE ACCOUNT STREAMING + BAR RECONSTRUCTOR
+EPIC: CS.D.EURUSD.MINI.IP | Cred: cred_ann_live.env
+Started: 2026-05-26 12:56:52
+============================================================
+
+[1] Logging into LIVE account...
+[OK] Account: HUFQF
+[OK] Endpoint: https://apd.marketdatasystems.com
+
+[2] Connecting Lightstreamer (live)...
+[OK] Connected
+
+[3] Subscribing PRICE:HUFQF:CS.D.EURUSD.MINI.IP ...
+[OK] Subscribed
+
+[4] Capturing 60 seconds of live ticks...
+

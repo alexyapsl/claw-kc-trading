@@ -1,0 +1,17 @@
+======================================================================
+STEP 2: CORRECTED LIGHTSTREAMER TEST (MARKET: + BID/OFFER)
+EPIC: IX.D.DOW.IFS.IP | Duration: 120s
+Time: 2026-05-26 22:36:43
+======================================================================
+
+[1] Logging into LIVE account...
+[OK] Account: HUFQF
+
+[2] Connecting Lightstreamer...
+[OK] Connected
+
+[3] Subscribing MARKET:IX.D.DOW.IFS.IP (BID/OFFER)...
+[OK] Subscribed
+
+[4] Capturing for 120 seconds...
+
